@@ -1,0 +1,57 @@
+import tkinter as tk
+#Ventana Principal
+ventana = tk.Tk()
+ventana.title("Simulador de Elementos")
+ventana.geometry("800x700+500+125")
+ventana.configure(bg = "Black")
+ventana.resizable(False, False)
+
+#Decoración para posicionar el mundo
+fondo_menu = tk.Frame(ventana)
+fondo_menu.configure(width=500, height=500, bg="white")
+fondo_menu.pack()
+fondo_menu.place(x=50, y=50)
+
+#Botones para seleccionar los elementos del mundo
+
+agregar_aire = tk.Button(ventana)
+agregar_aire.configure(width=5, height=2, bg="light sky blue")
+agregar_aire.pack()
+agregar_aire.place(x=50, y=575)
+
+agregar_arena = tk.Button(ventana)
+agregar_arena.configure(width=5, height=2, bg="khaki")
+agregar_arena.pack()
+agregar_arena.place(x=100, y=575)
+
+agregar_agua = tk.Button(ventana)
+agregar_agua.configure(width=5, height=2, bg="dodger blue")
+agregar_agua.pack()
+agregar_agua.place(x=150, y=575)
+
+agregar_piedra = tk.Button(ventana)
+agregar_piedra.configure(width=5, height=2, bg="gray")
+agregar_piedra.pack()
+agregar_piedra.place(x=200, y=575)
+
+agregar_tierra = tk.Button(ventana)
+agregar_tierra.configure(width=5, height=2, bg="saddle brown")
+agregar_tierra.pack()
+agregar_tierra.place(x=250, y=575)
+
+agregar_fuego = tk.Button(ventana)
+agregar_fuego.configure(width=5, height=2, bg="orange red")
+agregar_fuego.pack()
+agregar_fuego.place(x=300, y=575)
+
+agregar_semilla = tk.Button(ventana)
+agregar_semilla.configure(width=5, height=2, bg="aquamarine")
+agregar_semilla.pack()
+agregar_semilla.place(x=350, y=575)
+
+aspecto_semilla = tk.Frame(ventana)
+aspecto_semilla.configure(width=25, height=25, bg="green yellow")
+aspecto_semilla.pack()
+aspecto_semilla.place(x=360, y=582)
+
+ventana.mainloop()
