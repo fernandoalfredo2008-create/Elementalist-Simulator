@@ -44,14 +44,4 @@ agregar_fuego.configure(width=5, height=2, bg="orange red")
 agregar_fuego.pack()
 agregar_fuego.place(x=300, y=575)
 
-agregar_semilla = tk.Button(ventana)
-agregar_semilla.configure(width=5, height=2, bg="aquamarine")
-agregar_semilla.pack()
-agregar_semilla.place(x=350, y=575)
-
-aspecto_semilla = tk.Frame(ventana)
-aspecto_semilla.configure(width=25, height=25, bg="green yellow")
-aspecto_semilla.pack()
-aspecto_semilla.place(x=360, y=582)
-
 ventana.mainloop()
